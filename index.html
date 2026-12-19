@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mundo das Atividades | Livros de atividades para imprimir</title>
+<meta name="description" content="5 livros de atividades em PDF para imprimir em casa, para crianças de 4 a 6 anos. Um livro por R$ 4,90 ou os 5 por R$ 9,90.">
+<style>
+  :root { --fundo:#fffaf0; --painel:#ffffff; --azul:#1e88e5; --verde:#2e9e4f; --amarelo:#fdd835; --texto:#23232e; --apagado:#62626f; --borda:#e7dfcc; }
+  * { box-sizing:border-box; margin:0; }
+  body { font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif; background:var(--fundo); color:var(--texto); line-height:1.5; }
+  header { text-align:center; padding:36px 20px 30px; background:linear-gradient(#e3f2fd, var(--fundo)); }
+  .marca { letter-spacing:.14em; text-transform:uppercase; font-size:.8rem; font-weight:bold; color:var(--azul); }
+  h1 { font-size:clamp(1.8rem,7.5vw,2.7rem); line-height:1.12; max-width:14em; margin:10px auto 12px; }
+  h1 span { color:var(--azul); }
+  header p { max-width:30em; margin:0 auto; color:var(--apagado); font-size:1.05rem; }
+  .preco { display:inline-block; margin-top:20px; background:var(--amarelo); font-weight:bold; font-size:1.2rem; padding:9px 22px; border-radius:999px; }
+  main { max-width:560px; margin:0 auto; padding:0 18px 40px; }
+  h2 { font-size:1.3rem; margin:32px 0 12px; text-align:center; color:var(--azul); }
+  ul, ol { padding-left:1.3em; }
+  li { margin-bottom:8px; }
+  .livros { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+  .livro { position:relative; display:block; background:var(--painel); border:3px solid var(--borda); border-radius:14px; padding:10px; cursor:pointer; text-align:center; }
+  .livro input { position:absolute; top:10px; left:10px; width:22px; height:22px; accent-color:var(--azul); }
+  .livro img { width:100%; height:auto; border-radius:8px; display:block; }
+  .livro b { display:block; margin-top:8px; }
+  .livro small { color:var(--apagado); }
+  .livro:has(input:checked) { border-color:var(--azul); background:#eef6ff; }
+  .livro:has(input:focus-visible) { outline:3px solid var(--texto); outline-offset:2px; }
+  .kit { grid-column:1 / -1; display:flex; align-items:center; gap:12px; text-align:left; padding:14px 14px 14px 44px; }
+  .kit input { top:50%; transform:translateY(-50%); }
+  .kit .selo { margin-left:auto; background:var(--verde); color:#fff; font-weight:bold; padding:6px 12px; border-radius:999px; white-space:nowrap; }
+  .total { text-align:center; font-size:1.15rem; margin:16px 0 0; }
+  .total strong { color:var(--verde); font-size:1.4rem; }
+  .cartao { background:var(--painel); border:1px solid var(--borda); border-radius:16px; padding:20px; text-align:center; }
+  #qr { background:#fff; display:inline-block; padding:8px; border-radius:12px; line-height:0; border:1px solid var(--borda); }
+  #qr svg { width:210px; height:210px; max-width:100%; }
+  #copia { width:100%; font-family:monospace; font-size:.75rem; padding:10px; border:1px dashed #b9ae93; border-radius:8px; background:var(--fundo); color:var(--texto); resize:none; margin:12px 0; }
+  .botao { display:block; width:100%; border:0; cursor:pointer; text-decoration:none; text-align:center; font:inherit; font-weight:bold; font-size:1.05rem; padding:15px; border-radius:12px; }
+  .botao.pix { background:var(--amarelo); color:var(--texto); }
+  .botao.zap { background:#1fa855; color:#fff; }
+  .botao:focus-visible, #copia:focus-visible { outline:3px solid var(--texto); outline-offset:2px; }
+  .aviso { font-size:.85rem; color:var(--apagado); margin-top:10px; }
+  footer { text-align:center; font-size:.8rem; color:var(--apagado); padding:0 18px 30px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="marca" id="marca"></div>
+  <h1>Atividades para <span>imprimir em casa</span> e a criança aprender brincando</h1>
+  <p>5 livros em PDF para crianças de 4 a 6 anos: letras, números, formas, labirintos e desafios de lógica. Você imprime quantas vezes quiser.</p>
+  <div class="preco" id="preco"></div>
+</header>
+
+<main>
+  <h2>Escolha os livros</h2>
+  <div class="livros" id="livros"></div>
+  <p class="total">Total: <strong id="total"></strong></p>
+
+  <h2>O que você recebe</h2>
+  <ul>
+    <li>Arquivo em <strong>PDF</strong>, tamanho A4, pronto para imprimir em casa ou na papelaria.</li>
+    <li>Páginas para a criança pintar, cobrir, escrever, contar e ligar. Algumas têm figuras coloridas, mas também funcionam impressas em preto e branco.</li>
+    <li>Atividades com instrução curta em cada página, do fácil ao difícil.</li>
+    <li>Pode imprimir de novo sempre que a criança quiser repetir.</li>
+  </ul>
+
+  <h2>Como funciona</h2>
+  <ol>
+    <li>Marque os livros que você quer.</li>
+    <li>Pague o Pix abaixo.</li>
+    <li>Toque no botão do WhatsApp e envie o comprovante.</li>
+    <li>Você recebe os arquivos em PDF na mesma conversa.</li>
+  </ol>
+
+  <h2>1. Pague com Pix</h2>
+  <div class="cartao">
+    <div id="qr"></div>
+    <textarea id="copia" rows="4" readonly aria-label="Código Pix copia e cola"></textarea>
+    <button class="botao pix" id="copiar" type="button">Copiar código Pix</button>
+    <p class="aviso">Abra o app do seu banco, escolha Pix e aponte a câmera para o QR Code, ou cole o código copiado.</p>
+  </div>
+
+  <h2>2. Receba seus livros</h2>
+  <div class="cartao">
+    <a class="botao zap" id="zap" href="#" target="_blank" rel="noopener">Enviar comprovante pelo WhatsApp</a>
+    <p class="aviso">Produto digital: não enviamos nada pelo correio. Uso da sua família, não revenda.</p>
+  </div>
+</main>
+
+<footer id="rodape"></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+// ===== Dados do negócio: mudar só aqui =====
+const CONFIG = {
+  marca: "Mundo das Atividades",
+  precoLivro: 4.90,
+  precoKit: 9.90,                    // os 5 livros juntos
+  pixChave: "07136442141",
+  pixNome: "MUNDO DAS ATIVIDADES",   // até 25 letras, sem acento
+  pixCidade: "BRASILIA",             // até 15 letras, sem acento
+  whatsapp: "5561996844793",
+  livros: [
+    { id: "letras", nome: "Letras de A a Z", paginas: 26 },
+    { id: "numeros", nome: "Números de 1 a 10", paginas: 15 },
+    { id: "formas", nome: "Formas e Cores", paginas: 15 },
+    { id: "labirintos", nome: "Labirintos", paginas: 15 },
+    { id: "logica", nome: "Desafios de Lógica", paginas: 15 }
+  ]
+};
+// ===========================================
+
+function campo(id, valor) { return id + String(valor.length).padStart(2, "0") + valor; }
+
+function crc16(texto) {
+  let c = 0xFFFF;
+  for (const ch of texto) {
+    c ^= ch.charCodeAt(0) << 8;
+    for (let i = 0; i < 8; i++) c = c & 0x8000 ? ((c << 1) ^ 0x1021) & 0xFFFF : (c << 1) & 0xFFFF;
+  }
+  return c.toString(16).toUpperCase().padStart(4, "0");
+}
+
+function codigoPix(cfg, valor) {
+  const corpo = campo("00", "01")
+    + campo("26", campo("00", "br.gov.bcb.pix") + campo("01", cfg.pixChave))
+    + campo("52", "0000") + campo("53", "986") + campo("54", valor.toFixed(2))
+    + campo("58", "BR") + campo("59", cfg.pixNome) + campo("60", cfg.pixCidade)
+    + campo("62", campo("05", "***")) + "6304";
+  return corpo + crc16(corpo);
+}
+
+const $ = (id) => document.getElementById(id);
+const reais = (v) => "R$ " + v.toFixed(2).replace(".", ",");
+let pix = "";
+
+$("marca").textContent = CONFIG.marca;
+$("preco").textContent = "1 livro " + reais(CONFIG.precoLivro) + "  •  os 5 por " + reais(CONFIG.precoKit);
+$("rodape").textContent = CONFIG.marca + " · livros de atividades em PDF";
+
+$("livros").innerHTML =
+  '<label class="livro kit"><input type="checkbox" id="kit" checked><span><b>Kit completo: os 5 livros</b>'
+  + "<small>86 páginas de atividades</small></span><span class=\"selo\">" + reais(CONFIG.precoKit) + "</span></label>"
+  + CONFIG.livros.map((l) =>
+    '<label class="livro"><input type="checkbox" class="um" value="' + l.id + '" checked>'
+    + '<img src="' + l.id + '.png" width="551" height="780" alt="Capa do livro ' + l.nome + '">'
+    + "<b>" + l.nome + "</b><small>" + l.paginas + " páginas · " + reais(CONFIG.precoLivro) + "</small></label>").join("");
+
+const kit = $("kit");
+const caixas = [...document.querySelectorAll(".um")];
+
+function atualizar() {
+  const escolhidos = CONFIG.livros.filter((l, i) => caixas[i].checked);
+  // nunca cobra mais que o kit: 3 livros avulsos já passariam do preço dos 5
+  const total = Math.min(escolhidos.length * CONFIG.precoLivro, CONFIG.precoKit);
+  kit.checked = escolhidos.length === CONFIG.livros.length;
+  $("total").textContent = escolhidos.length ? reais(total) : "escolha um livro";
+  const vazio = !escolhidos.length;
+  $("copiar").disabled = vazio;
+  $("zap").style.visibility = vazio ? "hidden" : "visible";
+  if (vazio) { pix = ""; $("copia").value = ""; $("qr").innerHTML = ""; return; }
+  pix = codigoPix(CONFIG, total);
+  $("copia").value = pix;
+  if (window.qrcode) {
+    const qr = qrcode(0, "M");
+    qr.addData(pix);
+    qr.make();
+    $("qr").innerHTML = qr.createSvgTag({ cellSize: 4, margin: 2, scalable: true });
+  }
+  const pedido = (kit.checked ? "KIT COMPLETO (5 livros)" : escolhidos.length + (escolhidos.length > 1 ? " livros" : " livro"))
+    + "\n" + escolhidos.map((l, i) => (i + 1) + ". " + l.nome).join("\n");
+  $("zap").href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(
+    "Olá! Quero os livros de atividades.\n\nPedido: " + pedido + "\n\nValor: " + reais(total)
+    + "\n\nJá paguei o Pix e vou enviar o comprovante.");
+}
+
+kit.addEventListener("change", () => { caixas.forEach((c) => c.checked = kit.checked); atualizar(); });
+caixas.forEach((c) => c.addEventListener("change", atualizar));
+atualizar();
+
+$("copiar").addEventListener("click", async (e) => {
+  try { await navigator.clipboard.writeText(pix); }
+  catch { $("copia").select(); document.execCommand("copy"); }
+  e.target.textContent = "Código copiado!";
+  setTimeout(() => e.target.textContent = "Copiar código Pix", 2500);
+});
+</script>
+</body>
+</html>
